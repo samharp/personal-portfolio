@@ -9,12 +9,6 @@ footer{
   border-top: 1px solid var(--site-accent-color);
   margin-top: 3rem;
 }
-/* responsive */
-@media only screen and (max-width: 865px){
-  footer{
-    padding-top:30px;
-  }
-}
 /* ========== */
 
 
@@ -22,6 +16,15 @@ footer{
 /* footer containers */
 footer section{
 	min-height:100%;
+}
+/* footer CTA */
+footer .cta{
+  background-color:var(--site-secondary-accent-color);
+  color:var(--base-white);
+}
+footer .cta section{
+  padding-top:50px;
+  padding-bottom:50px;
 }
 /* ========== */
 
@@ -31,7 +34,7 @@ footer section{
   bottom:20px;
   right:20px;
   z-index:10;
-  background-color:var(--site-accent-color);
+  /* background-color:var(--site-accent-color); */
   border-radius:50%;
   text-align:center;
   width:36px;
@@ -87,6 +90,7 @@ footer .p-name .highlighter-container span{
 /* footer links */
 footer h2{
   font-size:1.5rem;
+  line-height:1.1;
 }
 .footer-link-container {
   margin-bottom: 10px;
