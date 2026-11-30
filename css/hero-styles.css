@@ -29,7 +29,7 @@
 }
 
 .say-hi-text.icon-link-tooltip{
-  bottom:calc(100% - 35px);
+  bottom:calc(100% - 1em);
   left:16px;
   transform:none;
 }

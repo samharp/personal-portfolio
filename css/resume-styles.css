@@ -78,7 +78,22 @@
 @media print {
   body {
     background: transparent !important;
+    font-size:10pt;
   }
+  h1{
+    font-size:24pt;
+    line-height:1.5;
+    margin-bottom:5pt;
+  }
+  h2{
+    font-size:18pt;
+    margin-bottom:5pt;
+  }
+  h3{
+    font-size:14pt;
+    margin-bottom:5pt;
+  }
+
   header, footer{
     display:none;
   }
@@ -90,6 +105,7 @@
     margin: 0;
     color: black!important;
     background-color: transparent!important;
+    gap:var(--space-small)!important;
   }
   .highlighter-container{
     background-color:transparent!important;
